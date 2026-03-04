@@ -1,0 +1,6 @@
+@CleanArchitecture.Api_HostAddress = https://localhost:5281
+
+GET {{CleanArchitecture.Api_HostAddress}}/api/
+Accept: application/json
+
+###
